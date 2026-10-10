@@ -1,0 +1,8 @@
+# Standard Crawl Rules for One Simulation
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /site-analytics
+
+# Link to the official XML sitemap
+Sitemap: https://onesimulation.co.in/sitemap.xml 
