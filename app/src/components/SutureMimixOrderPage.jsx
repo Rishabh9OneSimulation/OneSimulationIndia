@@ -525,8 +525,8 @@ const SutureMimixOrderPage = () => {
                   key={slide.id}
                   onClick={() => setCurrentSlide(index)}
                   className={`aspect-video rounded-lg overflow-hidden border-2 transition-all relative ${currentSlide === index
-                      ? 'border-blue-500'
-                      : 'border-gray-200 hover:border-gray-300'
+                    ? 'border-blue-500'
+                    : 'border-gray-200 hover:border-gray-300'
                     }`}
                 >
                   {slide.type === 'video' ? (

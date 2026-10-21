@@ -15,7 +15,6 @@ import coreSales from "../assets/Core Team/Sales Manager.jpeg";
 import coreIT from "../assets/Core Team/it-manager-manu-kumar.webp";
 import coreAI from "../assets/Core Team/Gen AI Engineer.png";
 import coreArtist from "../assets/Core Team/Artist.jpeg";
-import coreTeamPic from "../assets/Core Team/IMG_5148 2.jpg";
 import coreProductManager from "../assets/Core Team/product-manager-ayush-srivastava.webp";
 import coreDevops from "../assets/Core Team/devops-engineer-ritik.JPG";
 import coreCadDesigner from "../assets/Core Team/cad-designer.webp";
@@ -727,27 +726,7 @@ const AboutUs = () => {
               </p>
             </div>
 
-            {/* Member 5: Syed Sharique Shakeel */}
-            <div className="flex flex-col items-center text-center group">
-              <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden mb-4 border-2 border-gray-100 shadow-md transition-transform duration-300 group-hover:scale-105">
-                <img
-                  src={coreTeamPic}
-                  alt="Syed Sharique Shakeel"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <h3 className="text-lg sm:text-xl font-bold text-[#0f172a] mb-1 tracking-tight">
-                Syed Sharique Shakeel
-              </h3>
-              <p className="text-blue-500 text-xs sm:text-sm font-semibold mb-2">
-                Software Developer
-              </p>
-              <p className="text-gray-500 text-xs sm:text-sm leading-relaxed max-w-xs">
-                Builds scalable software solutions and applications
-              </p>
-            </div>
-
-            {/* Member 6: Asad Abbas */}
+            {/* Member 5: Asad Abbas */}
             <div className="flex flex-col items-center text-center group">
               <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden mb-4 border-2 border-gray-100 shadow-md transition-transform duration-300 group-hover:scale-105">
                 <img
@@ -767,7 +746,7 @@ const AboutUs = () => {
               </p>
             </div>
 
-            {/* Member 7: Md Farhan Naushad */}
+            {/* Member 6: Md Farhan Naushad */}
             <div className="flex flex-col items-center text-center group">
               <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden mb-4 border-2 border-gray-100 shadow-md transition-transform duration-300 group-hover:scale-105">
                 <img
@@ -787,7 +766,7 @@ const AboutUs = () => {
               </p>
             </div>
 
-            {/* Member 8: Mohammad Ubaida */}
+            {/* Member 7: Mohammad Ubaida */}
             <div className="flex flex-col items-center text-center group">
               <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden mb-4 border-2 border-gray-100 shadow-md transition-transform duration-300 group-hover:scale-105">
                 <img
@@ -807,7 +786,7 @@ const AboutUs = () => {
               </p>
             </div>
 
-            {/* Member 9: Rishabh Upadhyay */}
+            {/* Member 8: Rishabh Upadhyay */}
             <div className="flex flex-col items-center text-center group">
               <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden mb-4 border-2 border-gray-100 shadow-md transition-transform duration-300 group-hover:scale-105">
                 <img
@@ -827,7 +806,7 @@ const AboutUs = () => {
               </p>
             </div>
 
-            {/* Member 10: Priyanshu Bharti */}
+            {/* Member 9: Priyanshu Bharti */}
             <div className="flex flex-col items-center text-center group">
               <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden mb-4 border-2 border-gray-100 shadow-md transition-transform duration-300 group-hover:scale-105">
                 <img
@@ -847,7 +826,7 @@ const AboutUs = () => {
               </p>
             </div>
 
-            {/* Member 11: Azamul Ansari */}
+            {/* Member 10: Azamul Ansari */}
             <div className="flex flex-col items-center text-center group">
               <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden mb-4 border-2 border-gray-100 shadow-md transition-transform duration-300 group-hover:scale-105">
                 <img

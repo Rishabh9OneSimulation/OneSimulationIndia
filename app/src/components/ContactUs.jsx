@@ -87,7 +87,7 @@ const ContactUs = () => {
                   <h3 className="text-xl font-semibold text-gray-800 mb-2">Our Location</h3>
                   <p className="text-gray-700 text-lg leading-relaxed">
                     One Simulation<br />
-                    T4, B611, NX One<br />
+                    T2, NX One<br />
                     Greater Noida West<br />
                     Uttar Pradesh – 201306, India
                   </p>
@@ -119,14 +119,14 @@ const ContactUs = () => {
             {/* Google Map */}
             <div className="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 h-80">
               <iframe
-                src="https://maps.google.com/maps?q=One+Simulation+T4+B611+NX+One+Greater+Noida+West+Uttar+Pradesh+201306+India&t=&z=18&ie=UTF8&iwloc=B&output=embed"
+                src="https://maps.google.com/maps?q=One+Simulation+T2+NX+One+Greater+Noida+West+Uttar+Pradesh+201306+India&t=&z=18&ie=UTF8&iwloc=B&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="One Simulation Location - T4, B611, NX One, Greater Noida West"
+                title="One Simulation Location - T2, NX One, Greater Noida West"
               ></iframe>
             </div>
 

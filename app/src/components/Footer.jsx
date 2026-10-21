@@ -87,7 +87,7 @@ const Footer = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
                 </svg>
-                <span className="text-gray-300">One Simulation T4, B611, NX One, Greater Noida West Uttar Pradesh – 201306, India</span>
+                <span className="text-gray-300">One Simulation T2, NX One, Greater Noida West Uttar Pradesh – 201306, India</span>
               </li> */}
               <li className="flex items-start">
                 <a href="mailto:info@onelearninghealthcare.com" className="text-blue-400 hover:text-white mr-3" aria-label="Email us">
