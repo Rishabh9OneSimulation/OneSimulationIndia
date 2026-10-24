@@ -156,13 +156,71 @@ function IconSearch({ className }) {
   );
 }
 
+function IconExcel({ className }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+      <polyline points="14 2 14 8 20 8" />
+      <line x1="9" y1="13" x2="15" y2="17" />
+      <line x1="15" y1="13" x2="9" y2="17" />
+    </svg>
+  );
+}
+
+function exportRowsToExcel(rows, tableName, rangeFrom, rangeTo, priorityColumns) {
+  if (!rows || rows.length === 0) return;
+  const allKeys = Object.keys(rows[0]);
+  const keys = sortKeys(allKeys, priorityColumns || DEFAULT_COL_PRIORITY);
+
+  const header = keys.map((k) => `"${String(k).replace(/"/g, '""')}"`).join(',');
+  const lines = rows.map((row) =>
+    keys
+      .map((k) => {
+        let val = row[k];
+        if (val === null || val === undefined) return '""';
+        if (typeof val === 'object') {
+          try {
+            val = JSON.stringify(val);
+          } catch {
+            val = String(val);
+          }
+        } else {
+          val = String(val);
+        }
+        return `"${val.replace(/"/g, '""')}"`;
+      })
+      .join(',')
+  );
+
+  // Prepend UTF-8 Byte Order Mark (\uFEFF) so Excel natively recognizes UTF-8 formatting and characters
+  const csvContent = '\uFEFF' + [header, ...lines].join('\r\n');
+  const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+  const cleanTable = String(tableName || 'leads').trim();
+  const dateSuffix =
+    rangeFrom && rangeTo
+      ? `${rangeFrom}_to_${rangeTo}`
+      : 'all_time';
+  const fileDate = localTodayYmd();
+  const filename = `${cleanTable}_${dateSuffix}_${fileDate}.csv`;
+
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.setAttribute('href', url);
+  link.setAttribute('download', filename);
+  link.style.display = 'none';
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  URL.revokeObjectURL(url);
+}
+
 function sortKeys(keys, priority) {
   const set = new Set(priority.filter((k) => keys.includes(k)));
   const rest = keys.filter((k) => !set.has(k)).sort();
   return [...priority.filter((k) => set.has(k)), ...rest];
 }
 
-function AdminDataTable({ rows, title, subtitle, rowCount, priorityColumns }) {
+function AdminDataTable({ rows, title, subtitle, rowCount, priorityColumns, onExport }) {
   const keys = useMemo(() => {
     if (!rows || rows.length === 0) return [];
     const all = Object.keys(rows[0]);
@@ -187,11 +245,24 @@ function AdminDataTable({ rows, title, subtitle, rowCount, priorityColumns }) {
               <p className="text-slate-500 text-xs mt-1.5 font-mono leading-relaxed">{subtitle}</p>
             ) : null}
           </div>
-          {rowCount != null ? (
-            <span className="shrink-0 rounded-full bg-slate-800 border border-slate-700 px-3 py-1 text-xs font-medium text-slate-300 tabular-nums">
-              {rowCount} row{rowCount !== 1 ? 's' : ''} shown
-            </span>
-          ) : null}
+          <div className="flex flex-wrap items-center gap-2">
+            {onExport && (
+              <button
+                type="button"
+                onClick={onExport}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600/90 hover:bg-emerald-500 border border-emerald-500/80 px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition-colors cursor-pointer"
+                title="Download spreadsheet formatted for Excel (.csv)"
+              >
+                <IconExcel className="h-3.5 w-3.5" />
+                <span>Export to Excel</span>
+              </button>
+            )}
+            {rowCount != null ? (
+              <span className="shrink-0 rounded-full bg-slate-800 border border-slate-700 px-3 py-1 text-xs font-medium text-slate-300 tabular-nums">
+                {rowCount} row{rowCount !== 1 ? 's' : ''} shown
+              </span>
+            ) : null}
+          </div>
         </div>
       </div>
       <div className="overflow-x-auto max-h-[min(70vh,720px)] overflow-y-auto [scrollbar-width:thin] [scrollbar-color:rgba(71,85,105,0.6)_transparent]">
@@ -299,6 +370,11 @@ function AdminDbTablePanel({ token, tableName, rangeFrom, rangeTo }) {
     subtitleParts.push('All time (no date filter)');
   }
 
+  const handleExport = useCallback(() => {
+    if (!rows || rows.length === 0) return;
+    exportRowsToExcel(rows, tableName, rangeFrom, rangeTo, DEFAULT_COL_PRIORITY);
+  }, [rows, tableName, rangeFrom, rangeTo]);
+
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center gap-3">
@@ -306,7 +382,7 @@ function AdminDbTablePanel({ token, tableName, rangeFrom, rangeTo }) {
           type="button"
           onClick={load}
           disabled={loading}
-          className="inline-flex items-center gap-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600/80 px-4 py-2.5 text-sm font-medium text-white disabled:opacity-50 shadow-sm"
+          className="inline-flex items-center gap-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600/80 px-4 py-2.5 text-sm font-medium text-white disabled:opacity-50 shadow-sm transition-colors cursor-pointer"
         >
           {loading ? (
             <>
@@ -316,6 +392,17 @@ function AdminDbTablePanel({ token, tableName, rangeFrom, rangeTo }) {
           ) : (
             <>Refresh data</>
           )}
+        </button>
+
+        <button
+          type="button"
+          onClick={handleExport}
+          disabled={!rows || rows.length === 0 || loading}
+          className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 border border-emerald-500/80 px-4 py-2.5 text-sm font-medium text-white disabled:opacity-40 disabled:hover:bg-emerald-600 shadow-sm transition-all cursor-pointer"
+          title={rows && rows.length ? `Export ${rows.length} records to Excel (.csv)` : 'No records available to export'}
+        >
+          <IconExcel className="h-4 w-4 shrink-0" />
+          <span>Export to Excel{rows && rows.length ? ` (${rows.length})` : ''}</span>
         </button>
       </div>
       {error ? (
@@ -327,6 +414,7 @@ function AdminDbTablePanel({ token, tableName, rangeFrom, rangeTo }) {
         subtitle={subtitleParts.length ? subtitleParts.join(' · ') : undefined}
         rowCount={n}
         priorityColumns={DEFAULT_COL_PRIORITY}
+        onExport={rows && rows.length > 0 ? handleExport : undefined}
       />
     </div>
   );
