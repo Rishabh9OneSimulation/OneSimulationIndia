@@ -64,3 +64,7 @@ Monorepo for the OneSimulation web platform.
 
 - `backend/uploads/` (user-uploaded resumes etc.) and `backend/email-previews/` are gitignored — they're runtime artifacts.
 - Never commit `.env` files. The repo only tracks `.env.example` templates.
+
+
+
+latest comit at 31/10/2026
