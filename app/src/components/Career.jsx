@@ -7,6 +7,8 @@ import React, { useState } from "react";
 // import cornerstoneJsImage from "../assets/Career/cornerstone_Js_career.png";
 // import videoEditorImage from "../assets/Career/VideoEditor_career.jpg";
 // import salesTelecallerImage from "../assets/Career/sales_telecaller_career.jpeg";
+import graphicDesignerVideoEditorImage from "../assets/Career/graphic_designer_video_editor.jpg";
+import digitalMarketingInternPPOImage from "../assets/Career/digital_marketing_intern_ppo.jpg";
 import roboticsEngineerImage from "../assets/Career/Robotics Engineer.jpg";
 import electricalEngineerImage from "../assets/Career/Electrical Engineer.png";
 import industrialDesignerImage from "../assets/Career/Industrial Designer.jpeg";
@@ -190,7 +192,122 @@ const Career = () => {
       ]
     },
 */
-    "Robotics Engineer (Fresher) – Humanoid Robotics": {
+    "Graphic Designer & Video Editor Intern (with Pre-Placement Offer)": {
+      description: "About ONE Simulation: ONE Simulation builds medical and healthcare simulation solutions that help doctors, nurses and medical students practise clinical skills safely before they work on real patients. Our portfolio includes skill trainers and simulators such as the Bull's Eye Simulator, Fetal Therapy Skill Lab, Radiation-Free CT Simulator and Suture MIMIX Pad, used by medical colleges, hospitals, nursing and paramedical institutes. We are a fast-growing startup in the healthcare simulation and EdTech space, which means interns get real responsibility, direct exposure to the founders, and a clear path to a full-time role. About the Role: We are looking for a creative Graphic Designer & Video Editor Intern to bring the ONE Simulation brand to life. You will design graphics and edit videos that drive direct sales on our website and build brand recognition among doctors, medical students, educators and institutions. You will work closely with the digital marketing and sales teams to turn product features, demos and customer stories into content that people stop, watch and act on. Interns who consistently meet their targets will be offered a full-time position through a Pre-Placement Offer (PPO). Role: Graphic Designer & Video Editor Intern – Brand & Marketing Creatives. Location: Noida (on-site). Duration: 6 months, leading to a Pre-Placement Offer (PPO). Stipend: ₹5,000 – ₹10,000 per month + performance incentives. Eligibility: Final-semester students or fresh graduates (BBA / MBA, BFA / B.Des, Multimedia, Animation, Mass Communication or similar). Role type: Target-based (creative output, quality and campaign performance).",
+      responsibilities: [
+        "Design social media posts, carousels, stories and ad creatives for Instagram, LinkedIn, Facebook and YouTube",
+        "Create website banners, landing page visuals and product images that support direct online sales",
+        "Design brochures, product catalogues, flyers, posters and standees for conferences, workshops and exhibitions",
+        "Prepare sales presentations, proposal decks and email newsletter templates",
+        "Maintain and grow the ONE Simulation brand identity: logo use, colours, typography and templates",
+        "Shoot (with phone or camera) and edit product demo videos, tutorials and \"how it works\" explainers",
+        "Create short-form reels and YouTube Shorts for brand awareness and online sales",
+        "Edit customer testimonials, doctor and educator reviews, and event highlight videos",
+        "Add motion graphics, subtitles, music, voice-overs and product callouts",
+        "Produce video ad creatives for Meta, Google and YouTube campaigns",
+        "Work with the digital marketing team on the monthly content calendar and campaign launches",
+        "Support the sales team with product visuals, demo videos and pitch material",
+        "Keep an organised library of design and video assets",
+        "Track which creatives perform best and use that data to improve future work",
+        "Targets & Performance: Number of graphics, reels and videos delivered per week / month, on time",
+        "Targets & Performance: Engagement, views and click-through rates on published creatives",
+        "Targets & Performance: Performance of ad creatives (leads and direct website sales generated)",
+        "Targets & Performance: Quality and brand consistency, as reviewed by the team. Performance against these targets is reviewed regularly and is the primary basis for incentives and the PPO decision."
+      ],
+      requirements: [
+        "Final-semester students or fresh passouts (2025 / 2026 batch) in BBA / MBA, BFA / B.Des, Multimedia, Animation, Mass Communication or a related field",
+        "Hands-on skills in graphic design tools such as Adobe Photoshop, Illustrator and Canva",
+        "Hands-on skills in video editing tools such as Adobe Premiere Pro, After Effects, CapCut or DaVinci Resolve",
+        "A good eye for layout, typography, colour and storytelling",
+        "Understanding of social media formats and trends (reels, shorts, carousels)",
+        "Able to take feedback, work to deadlines and handle several projects at once",
+        "Basic photography or video shooting skills are a plus",
+        "Experience creating content for EdTech, healthcare or product brands is a plus",
+        "A portfolio of design and video work is mandatory",
+        "What You Get: Monthly stipend: ₹5,000 – ₹10,000, based on profile and performance",
+        "What You Get: Incentives: performance-linked incentives on top of the stipend",
+        "What You Get: Pre-Placement Offer (PPO): full-time role for interns who meet their targets",
+        "What You Get: Real brand and campaign work in the healthcare simulation and EdTech industry, direct mentorship from the founding team, internship certificate and letter of recommendation (on successful completion)",
+        "Selection Process: 1. CV and portfolio shortlisting, 2. Telephonic screening, 3. Design and video assignment, 4. Final interview with the founding team",
+        "How to Apply: Send your CV and portfolio link to hr@onesimulation.co.in with the subject line 'Application – Graphic Designer & Video Editor Intern (PPO)', or apply through our careers page."
+      ]
+    },
+    "Digital Marketing Intern (with Pre-Placement Offer)": {
+      description: "About ONE Simulation: ONE Simulation builds medical and healthcare simulation solutions that help doctors, nurses and medical students practise clinical skills safely before they work on real patients. Our portfolio includes skill trainers and simulators such as the Bull's Eye Simulator, Fetal Therapy Skill Lab, Radiation-Free CT Simulator and Suture MIMIX Pad, used by medical colleges, hospitals, nursing and paramedical institutes. We are a fast-growing startup in the healthcare simulation and EdTech space, which means interns get real responsibility, direct exposure to the founders, and a clear path to a full-time role. About the Role: We are looking for a creative, data-driven Digital Marketing Intern to drive online sales and build the ONE Simulation brand among doctors, medical students, educators and institutions. You will plan and run campaigns across social media, search, email and marketplaces, generate qualified leads for the sales team, and grow orders from our website and online channels. Interns who consistently meet their targets will be offered a full-time position through a Pre-Placement Offer (PPO). Role: Digital Marketing Intern – Online Sales & Brand Marketing. Location: Noida (on-site). Duration: 6 months, leading to a Pre-Placement Offer (PPO). Stipend: ₹5,000 – ₹10,000 per month + performance incentives. Eligibility: BBA / MBA – final-semester students or fresh graduates. Role type: Target-based (leads, online sales and brand growth).",
+      responsibilities: [
+        "Online sales & lead generation: Plan and run performance campaigns on Meta (Facebook / Instagram), Google Ads and LinkedIn to generate leads and online orders",
+        "Online sales & lead generation: Drive traffic, conversions and direct sales on the ONE Simulation website and product pages",
+        "Online sales & lead generation: Build and manage email and WhatsApp campaigns to nurture leads and promote offers, launches and workshops",
+        "Online sales & lead generation: Work closely with the sales team to hand over qualified leads and track them through to closure",
+        "Online sales & lead generation: Optimise landing pages, ad creatives and budgets based on performance data",
+        "Brand marketing & content: Manage ONE Simulation's social media handles (Instagram, LinkedIn, YouTube, Facebook) and grow followers and engagement",
+        "Brand marketing & content: Create content such as product reels, demo videos, carousels, blogs, case studies and testimonials",
+        "Brand marketing & content: Promote ONE Simulation at medical conferences, workshops and webinars, before, during and after each event",
+        "Brand marketing & content: Support SEO: keyword research, on-page optimisation, blog content and Google Business profile",
+        "Brand marketing & content: Collaborate with doctors, medical educators and student influencers for product reviews and brand partnerships",
+        "Brand marketing & content: Keep the brand voice and visual identity consistent across all channels",
+        "Analytics & reporting: Track campaign performance using Google Analytics, Meta Ads Manager and other tools",
+        "Analytics & reporting: Share weekly reports on leads, cost per lead, conversions, online revenue and engagement",
+        "Analytics & reporting: Research competitors and market trends in healthcare simulation and EdTech",
+        "Targets & Performance: Number of qualified leads generated",
+        "Targets & Performance: Direct orders and revenue from the ONE Simulation website",
+        "Targets & Performance: Cost per lead and return on ad spend",
+        "Targets & Performance: Growth in followers, engagement and website traffic. Performance against these targets is reviewed regularly and is the primary basis for incentives and the PPO decision."
+      ],
+      requirements: [
+        "BBA or MBA students in their last semester, or fresh passouts (2025 / 2026 batch)",
+        "Specialisation in Marketing / Digital Marketing preferred",
+        "Working knowledge of social media platforms and how paid ads work (Meta, Google, LinkedIn)",
+        "Good writing skills in English; Hindi is a plus",
+        "Basic design and video editing skills (Canva, CapCut or similar)",
+        "Comfortable with numbers: able to read campaign data and make decisions from it",
+        "Creative, self-driven and comfortable working with targets",
+        "Certifications in Google Ads, Google Analytics or Meta Blueprint are a plus",
+        "Prior internship or freelance work in digital marketing (especially EdTech or healthcare) is a plus",
+        "A portfolio of pages, campaigns or content you have managed is a strong plus",
+        "What You Get: Monthly stipend: ₹5,000 – ₹10,000, based on profile and performance",
+        "What You Get: Incentives: performance-linked incentives on leads and online sales, on top of the stipend",
+        "What You Get: Pre-Placement Offer (PPO): full-time role for interns who meet their targets",
+        "What You Get: Hands-on experience running real budgets and campaigns in the healthcare simulation and EdTech industry, direct mentorship from the founding team, internship certificate and letter of recommendation (on successful completion)",
+        "Selection Process: 1. Application / CV and portfolio shortlisting, 2. Telephonic screening, 3. Short assignment, 4. Final interview with the founding team",
+        "How to Apply: Send your CV (and portfolio, if any) to hr@onesimulation.co.in with the subject line 'Application – Digital Marketing Intern (PPO)', or apply through our careers page."
+      ]
+    },
+    "Sales Intern (with Pre-Placement Offer)": {
+      description: "About ONE Simulation: ONE Simulation builds medical and healthcare simulation solutions that help doctors, nurses and medical students practise clinical skills safely before they work on real patients. Our portfolio includes skill trainers and simulators such as the Bull's Eye Simulator, Fetal Therapy Skill Lab, Radiation-Free CT Simulator and Suture MIMIX Pad, used by medical colleges, hospitals, nursing and paramedical institutes. We are a fast-growing startup, which means interns get real responsibility, direct exposure to the founders, and a clear path to a full-time role. About the Role: We are looking for driven, target-oriented Sales Interns who want to start their career in B2B / institutional sales in the healthcare simulation and EdTech space. You will own a set of monthly targets, reach out to prospective institutions, demo our products and help close deals. Interns who consistently meet their targets will be offered a full-time position through a Pre-Placement Offer (PPO). Role: Sales Intern – Healthcare Simulation & EdTech. Location: Noida (on-site, with field visits). Duration: 6 months, leading to a Pre-Placement Offer (PPO). Stipend: ₹5,000 – ₹10,000 per month + performance incentives. Eligibility: BBA / MBA – final-semester students or fresh graduates. Role type: Target-based sales.",
+      responsibilities: [
+        "Identify and generate leads among medical colleges, hospitals, nursing schools, skill labs and training centres",
+        "Reach out to prospects through calls, email, LinkedIn and WhatsApp, and fix meetings with decision-makers (Deans, HODs, Medical Education Units, procurement teams)",
+        "Present and demonstrate ONE Simulation products, online and in person",
+        "Understand each institution's training needs and recommend the right simulators or skill-lab setups",
+        "Prepare quotations and follow up through to order closure and payment",
+        "Achieve weekly and monthly targets for calls, meetings, demos and revenue",
+        "Maintain accurate records of leads, follow-ups and pipeline in the CRM / tracker",
+        "Support the team at medical conferences, workshops and exhibitions",
+        "Share market feedback, competitor information and customer insights with the team",
+        "Targets & Performance: Number of qualified leads generated",
+        "Targets & Performance: Number of meetings / product demos conducted",
+        "Targets & Performance: Orders closed and revenue achieved. Performance against these targets is reviewed regularly and is the primary basis for incentives and the PPO decision."
+      ],
+      requirements: [
+        "BBA or MBA students in their last semester, or fresh passouts (2025 / 2026 batch)",
+        "Specialisation in Marketing / Sales preferred, but not mandatory",
+        "Excellent spoken and written communication in English and Hindi",
+        "Confident on calls and comfortable meeting senior professionals",
+        "Self-motivated, persistent and comfortable working with targets",
+        "Willing to travel locally for client meetings and events",
+        "Basic proficiency in MS Excel / Google Sheets and email",
+        "Interest in healthcare, medical education or technology is a plus",
+        "Prior internship in sales (especially EdTech sales), business development or marketing is a plus",
+        "What You Get: Monthly stipend: ₹5,000 – ₹10,000, based on profile and performance",
+        "What You Get: Incentives: attractive, uncapped performance-linked incentives on top of the stipend",
+        "What You Get: Pre-Placement Offer (PPO): full-time role for interns who meet their targets",
+        "What You Get: Hands-on training in B2B / institutional sales and the healthcare simulation and EdTech industry, direct mentorship from the founding team, internship certificate and letter of recommendation (on successful completion), exposure to medical conferences, events and senior healthcare stakeholders",
+        "Selection Process: 1. Application / CV shortlisting, 2. Telephonic screening, 3. Sales role-play or short assignment, 4. Final interview with the founding team",
+        "How to Apply: Send your CV to hr@onesimulation.co.in with the subject line 'Application – Sales Intern (PPO)', or apply through our careers page."
+      ]
+    },
+    "Robotics Engineer Intern – Humanoid Robotics": {
       description: "At ONE Simulation, we are building next-generation healthcare simulation technologies, medical training platforms, AI-powered learning systems, and advanced robotics solutions. We are now expanding into Humanoid Robotics and are looking for passionate young engineers who want to build real robots from the ground up. This is an opportunity to work on the complete humanoid robot development lifecycle—from mechanical assembly and electronics integration to embedded systems, AI, computer vision, and autonomous behaviors. Role Overview: We are seeking a highly motivated Robotics Engineer (Fresher) who is passionate about robotics, AI, automation, and innovation. The selected candidate will work directly with our engineering team to design, assemble, program, test, and improve humanoid robotic systems. If you spend your free time building robots, experimenting with Arduino/ESP32, coding autonomous systems, or exploring AI and computer vision, we would love to meet you.",
       responsibilities: [
         "Assist in designing and building humanoid robotic systems.",
@@ -230,7 +347,7 @@ const Career = () => {
         "[Bonus] Experience with ROS, SLAM, Computer Vision, or Reinforcement Learning."
       ]
     },
-    "Electrical Engineer / Electronics Technician (Micro-Soldering & Robotics Assembly)": {
+    "Electrical Engineer / Electronics Technician Intern (Micro-Soldering & Robotics Assembly)": {
       description: "At ONE Simulation, we develop advanced healthcare simulation systems, medical training technologies, AI-enabled learning platforms, and next-generation robotics solutions. As we expand our robotics division, we are seeking skilled technicians and engineers who excel in precision electronics assembly and micro-soldering. We are looking for a highly skilled Electrical Engineer / Electronics Technician with hands-on experience in micro-soldering, PCB assembly, nano-scale electrical connections, wiring harness fabrication, and electronics integration. The ideal candidate should be comfortable working with delicate electronic components, sensors, controllers, and embedded systems used in advanced robotic and simulation products.",
       responsibilities: [
         "Assemble electronic systems for robotics and simulation products.",
@@ -268,7 +385,7 @@ const Career = () => {
         "Comfortable working in a startup environment as a problem solver with a quality-focused approach."
       ]
     },
-    "Industrial Designer": {
+    "Industrial Designer Intern": {
       description: "We are looking for a creative and detail-oriented Industrial Designer to develop innovative product designs from concept to production. The role involves translating user needs and technical requirements into functional, aesthetic, and manufacturable designs. Opportunity to work on cutting-edge product innovations in a collaborative and hands-on design environment with exposure to end-to-end product development.",
       responsibilities: [
         "Generate innovative product concepts based on user needs and business goals.",
@@ -303,7 +420,7 @@ const Career = () => {
         "Ability to work in a fast-paced, iterative environment."
       ]
     },
-    "3D Modeler – Human Anatomy & Immersive Technologies": {
+    "3D Modeler Intern – Human Anatomy & Immersive Technologies": {
       description: "We are seeking an exceptionally skilled 3D Modeler with a deep understanding of human anatomy to join our immersive technology team. You will be responsible for building highly accurate, medical-grade 3D anatomical models and optimizing them for real-time Augmented Reality (AR) and Virtual Reality (VR) platforms.",
       responsibilities: [
         "Anatomy Modeling & Sculpting: Create highly detailed, photorealistic 3D human models (organs, skeleton, musculature, vascular systems) from medical references, CT scans, and 2D/3D concepts.",
@@ -318,7 +435,7 @@ const Career = () => {
         "Anatomical Accuracy: A strong portfolio showcasing clean topology, realistic texturing (PBR), and a strict eye for human proportions and biological accuracy."
       ]
     },
-    "Silicon Artist – Sculpture & Medical Simulation Models": {
+    "Silicon Artist Intern – Sculpture & Medical Simulation Models": {
       description: "ONE Simulation is a leading healthcare simulation company focused on developing high-fidelity medical training models, anatomical simulators, and innovative educational solutions for healthcare professionals. We are looking for a passionate and creative Silicon Artist who enjoys transforming ideas into lifelike anatomical models and simulation products. The Silicon Artist will be responsible for designing, sculpting, moulding, and finishing highly realistic anatomical and medical simulation models.",
       responsibilities: [
         "Create high-quality sculptures based on anatomical references and design briefs.",
@@ -348,33 +465,6 @@ const Career = () => {
         "Passionate about art and creating realistic human forms, loves working with hands and experimenting with materials.",
         "Exceptional attention to detail, takes ownership of projects from concept to final product.",
         "Enjoys working in a fast-paced startup environment and is eager to learn and innovate continuously."
-      ]
-    },
-    "Sales Specialist – Healthcare Simulation Solutions": {
-      description: "ONE Simulation is an innovative MedTech startup revolutionizing healthcare education through high fidelity simulation, AI-powered learning solutions, and immersive training technologies. Our products empower medical professionals and institutions with hands-on learning experiences that improve patient outcomes. We are looking for energetic, ambitious, and solution-driven individuals who are passionate about building relationships and creating value for customers. As a Sales Specialist, you will be responsible for identifying opportunities, engaging with healthcare institutions, medical colleges, hospitals, and training centers, and delivering customized simulation based solutions. This role is ideal for someone who enjoys interacting with people, solving customer challenges, and contributing to a fast-growing startup environment.",
-      responsibilities: [
-        "Identify and develop new business opportunities across healthcare and educational institutions.",
-        "Generate leads through outbound calls, emails, networking, and field visits.",
-        "Conduct product demonstrations and presentations for prospective customers.",
-        "Understand customer requirements and recommend appropriate simulation solutions.",
-        "Build and maintain long-term relationships with clients and key stakeholders.",
-        "Coordinate with internal teams to ensure smooth proposal, quotation, and order processes.",
-        "Follow up on inquiries and convert opportunities into successful sales.",
-        "Maintain an updated sales pipeline and CRM records.",
-        "Participate in exhibitions, conferences, workshops, and product launches.",
-        "Consistently achieve monthly and quarterly sales targets."
-      ],
-      requirements: [
-        "Bachelor's Degree in Business, Marketing, Life Sciences, Healthcare Management, or any related field (MBA in Sales/Marketing is an added advantage).",
-        "0–3 Years of experience in Sales, Business Development, or Customer Success (Fresh graduates with exceptional communication skills are encouraged to apply).",
-        "Excellent communication and presentation skills.",
-        "Strong negotiation and relationship-building abilities.",
-        "A proactive attitude with a 'solution-first' mindset.",
-        "Passion for sales, technology, and continuous learning.",
-        "Ability to work independently and take ownership of responsibilities.",
-        "Comfortable working in a fast-paced startup environment.",
-        "Willingness to travel when required.",
-        "[Preferred] Experience in Medical Devices, Healthcare Technology, Medical Education, Healthcare Simulation, Pharmaceutical Sales, Hospital Equipment, EdTech or B2B Solution Selling."
       ]
     }
   };
@@ -773,12 +863,120 @@ const Career = () => {
             </div>
             )}
 
-            {/* Robotics Engineer (Fresher) */}
+            {/* Graphic Designer & Video Editor Intern (with Pre-Placement Offer) */}
+            <div className="bg-white rounded-xl md:rounded-2xl shadow-lg border border-gray-200 overflow-hidden hover:shadow-xl transition-shadow">
+              <div className="h-40 sm:h-48 relative overflow-hidden">
+                <img
+                  src={graphicDesignerVideoEditorImage}
+                  alt="Graphic Designer & Video Editor Intern (with Pre-Placement Offer)"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-between p-3 md:p-4">
+                  <span className="bg-blue-500 text-white px-2.5 md:px-3 py-1 rounded-full text-xs font-semibold">
+                    Open Position
+                  </span>
+                  <span className="bg-emerald-500 text-white px-2.5 md:px-3 py-1 rounded-full text-xs font-semibold shadow-sm">
+                    PPO Included
+                  </span>
+                </div>
+              </div>
+              <div className="p-4 md:p-6">
+                <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
+                  Graphic Designer & Video Editor Intern (with Pre-Placement Offer)
+                </h3>
+                <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-3 md:mb-4">
+                  We are looking for a creative Graphic Designer & Video Editor Intern to bring the ONE Simulation brand to life. You will design graphics and edit videos that drive direct sales on our website and build brand recognition among doctors, medical students, educators and institutions.
+                </p>
+                <button
+                  onClick={() => openModal("Graphic Designer & Video Editor Intern (with Pre-Placement Offer)")}
+                  className="text-blue-600 font-medium text-xs sm:text-sm hover:text-blue-800 transition-colors flex items-center gap-1"
+                >
+                  Apply Now
+                  <svg className="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            {/* Digital Marketing Intern (with Pre-Placement Offer) */}
+            <div className="bg-white rounded-xl md:rounded-2xl shadow-lg border border-gray-200 overflow-hidden hover:shadow-xl transition-shadow">
+              <div className="h-40 sm:h-48 relative overflow-hidden">
+                <img
+                  src={digitalMarketingInternPPOImage}
+                  alt="Digital Marketing Intern (with Pre-Placement Offer)"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-between p-3 md:p-4">
+                  <span className="bg-blue-500 text-white px-2.5 md:px-3 py-1 rounded-full text-xs font-semibold">
+                    Open Position
+                  </span>
+                  <span className="bg-emerald-500 text-white px-2.5 md:px-3 py-1 rounded-full text-xs font-semibold shadow-sm">
+                    PPO Included
+                  </span>
+                </div>
+              </div>
+              <div className="p-4 md:p-6">
+                <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
+                  Digital Marketing Intern (with Pre-Placement Offer)
+                </h3>
+                <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-3 md:mb-4">
+                  We are looking for a creative, data-driven Digital Marketing Intern to drive online sales and build the ONE Simulation brand among doctors, medical students, educators and institutions.
+                </p>
+                <button
+                  onClick={() => openModal("Digital Marketing Intern (with Pre-Placement Offer)")}
+                  className="text-blue-600 font-medium text-xs sm:text-sm hover:text-blue-800 transition-colors flex items-center gap-1"
+                >
+                  Apply Now
+                  <svg className="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            {/* Sales Intern (with Pre-Placement Offer) */}
+            <div className="bg-white rounded-xl md:rounded-2xl shadow-lg border border-gray-200 overflow-hidden hover:shadow-xl transition-shadow">
+              <div className="h-40 sm:h-48 relative overflow-hidden">
+                <img
+                  src={salesSpecialistImage}
+                  alt="Sales Intern (with Pre-Placement Offer)"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-between p-3 md:p-4">
+                  <span className="bg-blue-500 text-white px-2.5 md:px-3 py-1 rounded-full text-xs font-semibold">
+                    Open Position
+                  </span>
+                  <span className="bg-emerald-500 text-white px-2.5 md:px-3 py-1 rounded-full text-xs font-semibold shadow-sm">
+                    PPO Included
+                  </span>
+                </div>
+              </div>
+              <div className="p-4 md:p-6">
+                <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
+                  Sales Intern (with Pre-Placement Offer)
+                </h3>
+                <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-3 md:mb-4">
+                  We are looking for driven, target-oriented Sales Interns who want to start their career in B2B / institutional sales in the healthcare simulation and EdTech space. You will own a set of monthly targets, reach out to prospective institutions, demo our products and help close deals.
+                </p>
+                <button
+                  onClick={() => openModal("Sales Intern (with Pre-Placement Offer)")}
+                  className="text-blue-600 font-medium text-xs sm:text-sm hover:text-blue-800 transition-colors flex items-center gap-1"
+                >
+                  Apply Now
+                  <svg className="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            {/* Robotics Engineer Intern */}
             <div className="bg-white rounded-xl md:rounded-2xl shadow-lg border border-gray-200 overflow-hidden hover:shadow-xl transition-shadow">
               <div className="h-40 sm:h-48 relative overflow-hidden">
                 <img
                   src={roboticsEngineerImage}
-                  alt="Robotics Engineer (Fresher) – Humanoid Robotics"
+                  alt="Robotics Engineer Intern – Humanoid Robotics"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-start p-3 md:p-4">
@@ -789,13 +987,13 @@ const Career = () => {
               </div>
               <div className="p-4 md:p-6">
                 <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-                  Robotics Engineer (Fresher)
+                  Robotics Engineer Intern
                 </h3>
                 <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-3 md:mb-4">
                   We are seeking a highly motivated Robotics Engineer who is passionate about robotics, AI, automation, and innovation to build real robots from the ground up.
                 </p>
                 <button
-                  onClick={() => openModal("Robotics Engineer (Fresher) – Humanoid Robotics")}
+                  onClick={() => openModal("Robotics Engineer Intern – Humanoid Robotics")}
                   className="text-blue-600 font-medium text-xs sm:text-sm hover:text-blue-800 transition-colors flex items-center gap-1"
                 >
                   Apply Now
@@ -806,12 +1004,12 @@ const Career = () => {
               </div>
             </div>
 
-            {/* Electrical Engineer */}
+            {/* Electrical Engineer Intern */}
             <div className="bg-white rounded-xl md:rounded-2xl shadow-lg border border-gray-200 overflow-hidden hover:shadow-xl transition-shadow">
               <div className="h-40 sm:h-48 relative overflow-hidden">
                 <img
                   src={electricalEngineerImage}
-                  alt="Electrical Engineer / Electronics Technician"
+                  alt="Electrical Engineer / Electronics Technician Intern"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-start p-3 md:p-4">
@@ -822,13 +1020,13 @@ const Career = () => {
               </div>
               <div className="p-4 md:p-6">
                 <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-                  Electrical Engineer / Electronics Technician
+                  Electrical Engineer / Electronics Technician Intern
                 </h3>
                 <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-3 md:mb-4">
                   We are looking for a highly skilled Electrical Engineer / Electronics Technician with hands-on experience in micro-soldering, PCB assembly, nano-scale electrical connections, wiring harness fabrication, and electronics integration.
                 </p>
                 <button
-                  onClick={() => openModal("Electrical Engineer / Electronics Technician (Micro-Soldering & Robotics Assembly)")}
+                  onClick={() => openModal("Electrical Engineer / Electronics Technician Intern (Micro-Soldering & Robotics Assembly)")}
                   className="text-blue-600 font-medium text-xs sm:text-sm hover:text-blue-800 transition-colors flex items-center gap-1"
                 >
                   Apply Now
@@ -839,12 +1037,12 @@ const Career = () => {
               </div>
             </div>
 
-            {/* Industrial Designer */}
+            {/* Industrial Designer Intern */}
             <div className="bg-white rounded-xl md:rounded-2xl shadow-lg border border-gray-200 overflow-hidden hover:shadow-xl transition-shadow">
               <div className="h-40 sm:h-48 relative overflow-hidden">
                 <img
                   src={industrialDesignerImage}
-                  alt="Industrial Designer"
+                  alt="Industrial Designer Intern"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-start p-3 md:p-4">
@@ -855,13 +1053,13 @@ const Career = () => {
               </div>
               <div className="p-4 md:p-6">
                 <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-                  Industrial Designer
+                  Industrial Designer Intern
                 </h3>
                 <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-3 md:mb-4">
                   We are looking for a creative and detail-oriented Industrial Designer to develop innovative product designs from concept to production.
                 </p>
                 <button
-                  onClick={() => openModal("Industrial Designer")}
+                  onClick={() => openModal("Industrial Designer Intern")}
                   className="text-blue-600 font-medium text-xs sm:text-sm hover:text-blue-800 transition-colors flex items-center gap-1"
                 >
                   Apply Now
@@ -872,12 +1070,12 @@ const Career = () => {
               </div>
             </div>
 
-            {/* 3D Modeler */}
+            {/* 3D Modeler Intern */}
             <div className="bg-white rounded-xl md:rounded-2xl shadow-lg border border-gray-200 overflow-hidden hover:shadow-xl transition-shadow">
               <div className="h-40 sm:h-48 relative overflow-hidden">
                 <img
                   src={threeDModelerImage}
-                  alt="3D Modeler"
+                  alt="3D Modeler Intern"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-start p-3 md:p-4">
@@ -888,13 +1086,13 @@ const Career = () => {
               </div>
               <div className="p-4 md:p-6">
                 <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-                  3D Modeler
+                  3D Modeler Intern
                 </h3>
                 <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-3 md:mb-4">
                   We are seeking an exceptionally skilled 3D Modeler with a deep understanding of human anatomy to join our immersive technology team.
                 </p>
                 <button
-                  onClick={() => openModal("3D Modeler – Human Anatomy & Immersive Technologies")}
+                  onClick={() => openModal("3D Modeler Intern – Human Anatomy & Immersive Technologies")}
                   className="text-blue-600 font-medium text-xs sm:text-sm hover:text-blue-800 transition-colors flex items-center gap-1"
                 >
                   Apply Now
@@ -905,12 +1103,12 @@ const Career = () => {
               </div>
             </div>
 
-            {/* Silicon Artist */}
+            {/* Silicon Artist Intern */}
             <div className="bg-white rounded-xl md:rounded-2xl shadow-lg border border-gray-200 overflow-hidden hover:shadow-xl transition-shadow">
               <div className="h-40 sm:h-48 relative overflow-hidden">
                 <img
                   src={siliconArtistImage}
-                  alt="Silicon Artist"
+                  alt="Silicon Artist Intern"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-start p-3 md:p-4">
@@ -921,46 +1119,13 @@ const Career = () => {
               </div>
               <div className="p-4 md:p-6">
                 <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-                  Silicon Artist
+                  Silicon Artist Intern
                 </h3>
                 <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-3 md:mb-4">
                   We are looking for a passionate and creative Silicon Artist who enjoys transforming ideas into lifelike anatomical models and simulation products.
                 </p>
                 <button
-                  onClick={() => openModal("Silicon Artist – Sculpture & Medical Simulation Models")}
-                  className="text-blue-600 font-medium text-xs sm:text-sm hover:text-blue-800 transition-colors flex items-center gap-1"
-                >
-                  Apply Now
-                  <svg className="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                  </svg>
-                </button>
-              </div>
-            </div>
-
-            {/* Sales Specialist */}
-            <div className="bg-white rounded-xl md:rounded-2xl shadow-lg border border-gray-200 overflow-hidden hover:shadow-xl transition-shadow">
-              <div className="h-40 sm:h-48 relative overflow-hidden">
-                <img
-                  src={salesSpecialistImage}
-                  alt="Sales Specialist"
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-start p-3 md:p-4">
-                  <span className="bg-blue-500 text-white px-2.5 md:px-3 py-1 rounded-full text-xs font-semibold">
-                    Open Position
-                  </span>
-                </div>
-              </div>
-              <div className="p-4 md:p-6">
-                <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-                  Sales Specialist
-                </h3>
-                <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-3 md:mb-4">
-                  We are looking for energetic, ambitious, and solution-driven individuals who are passionate about building relationships and creating value for customers.
-                </p>
-                <button
-                  onClick={() => openModal("Sales Specialist – Healthcare Simulation Solutions")}
+                  onClick={() => openModal("Silicon Artist Intern – Sculpture & Medical Simulation Models")}
                   className="text-blue-600 font-medium text-xs sm:text-sm hover:text-blue-800 transition-colors flex items-center gap-1"
                 >
                   Apply Now
