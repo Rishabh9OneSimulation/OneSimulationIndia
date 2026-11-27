@@ -69,7 +69,7 @@ const Footer = () => {
               <li><Link to="/portfolio/bulls-eye" className="text-gray-300 hover:text-white transition-colors duration-300">Bull's Eye Simulator</Link></li>
               <li><Link to="/portfolio/ct-simulation" className="text-gray-300 hover:text-white transition-colors duration-300">CT Simulator</Link></li>
               <li><Link to="/portfolio/suture-pad" className="text-gray-300 hover:text-white transition-colors duration-300">Suture Pad</Link></li>
-              <li><Link to="/portfolio/breve" className="text-gray-300 hover:text-white transition-colors duration-300">B.R.E.V.A Simulator</Link></li>
+              <li><Link to="/portfolio/breva" className="text-gray-300 hover:text-white transition-colors duration-300">B.R.E.V.A Simulator</Link></li>
               <li><Link to="/portfolio/fetal-amnio" className="text-gray-300 hover:text-white transition-colors duration-300">Fetal Therapy Series</Link></li>
               <li><Link to="/portfolio/msk-intervention" className="text-gray-300 hover:text-white transition-colors duration-300">MSK Intervention</Link></li>
             </ul>

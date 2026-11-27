@@ -1588,7 +1588,7 @@ const ROUTE_SEO = {
       { name: "Allied Health Imaging Lab", item: "https://onesimulation.co.in/portfolio/turnkey-allied-health" }
     ]
   },
-  '/portfolio/breve': {
+  '/portfolio/breva': {
     title: "B.R.E.V.A Breast Radiology Education, Visualization & Assessment | One Simulation",
     description: "Master real-time needling, axillary lymph node targeting, and ultrasound-guided breast biopsy procedures repeatedly with the B.R.E.V.A high-fidelity simulator.",
     ogDesc: "Master real-time needling, axillary lymph node targeting, and ultrasound-guided breast biopsy procedures repeatedly with the B.R.E.V.A high-fidelity simulator.",
@@ -1618,7 +1618,7 @@ const ROUTE_SEO = {
       "category": "Breast Intervention Simulation",
       "offers": {
         "@type": "Offer",
-        "url": "https://onesimulation.co.in/portfolio/breve",
+        "url": "https://onesimulation.co.in/portfolio/breva",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock"
       },
@@ -1670,7 +1670,7 @@ const ROUTE_SEO = {
     breadcrumbs: [
       { name: "Home", item: "https://onesimulation.co.in/" },
       { name: "Portfolio", item: "https://onesimulation.co.in/product-list" },
-      { name: "B.R.E.V.A", item: "https://onesimulation.co.in/portfolio/breve" }
+      { name: "B.R.E.V.A", item: "https://onesimulation.co.in/portfolio/breva" }
     ],
     faqs: [
       {
@@ -1686,6 +1686,12 @@ const ROUTE_SEO = {
         answer: "It is specifically engineered for radiologists, sonologists, breast surgeons, OB-GYN specialists, medical colleges, simulation skill labs, and post-graduate medical residents."
       }
     ]
+  },
+  '/portfolio/breve': {
+    canonical: "https://onesimulation.co.in/portfolio/breva",
+    title: "B.R.E.V.A Breast Radiology Education, Visualization & Assessment | One Simulation",
+    description: "Master real-time needling, axillary lymph node targeting, and ultrasound-guided breast biopsy procedures repeatedly with the B.R.E.V.A high-fidelity simulator.",
+    ogDesc: "Master real-time needling, axillary lymph node targeting, and ultrasound-guided breast biopsy procedures repeatedly with the B.R.E.V.A high-fidelity simulator."
   },
   '/brava-order': {
     title: "Order B.R.E.V.A Breast Biopsy Simulator | One Simulation",
@@ -2829,6 +2835,7 @@ function prerender() {
       '/portfolio/fetal-shunt': 'FetalMedicine.jpeg',
       '/portfolio/fetal-bipolar-cord': 'FetalMedicine.jpeg',
       '/portfolio/fetal-meningomylocele': 'FetalMedicine.jpeg',
+      '/portfolio/breva': 'Breva2.png',
       '/portfolio/breve': 'Breva2.png',
       '/brava-order': 'Breva2.png',
       '/brava-checkout': 'Breva2.png',
@@ -2837,6 +2844,7 @@ function prerender() {
     const activeRouteImage = `https://onesimulation.co.in/Images/${imageFilename}`;
 
     // Construct metadata markup for injection
+    const canonicalUrl = seo.canonical || `https://onesimulation.co.in${route === '/' ? '' : route}`;
     const seoTags = `
   <title>${seo.title}</title>
   <meta name="description" content="${seo.description}" />
@@ -2847,7 +2855,7 @@ function prerender() {
   <meta name="twitter:title" content="${seo.title}" />
   <meta name="twitter:description" content="${seo.description}" />
   <meta name="twitter:image" content="${activeRouteImage}" />
-  <link rel="canonical" href="https://onesimulation.co.in${route === '/' ? '' : route}" />
+  <link rel="canonical" href="${canonicalUrl}" />
   ${compiledSchema ? `<script id="json-ld-schema" type="application/ld+json">${JSON.stringify(compiledSchema)}</script>` : ''}
 `;
 

@@ -115,7 +115,7 @@ const Breva = () => {
                 Order B.R.E.V.A
               </Link>
               <Link
-                to="/portfolio/breve"
+                to="/portfolio/breva"
                 className="inline-flex items-center justify-center rounded-xl border-2 border-slate-300 bg-white px-8 py-3.5 text-center text-base font-semibold text-slate-800 shadow-sm transition hover:border-slate-400 hover:bg-slate-50"
               >
                 Explore the product

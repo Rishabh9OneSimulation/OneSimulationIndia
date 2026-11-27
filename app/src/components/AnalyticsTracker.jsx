@@ -69,7 +69,7 @@ function generateSEOAltText(pathname, src) {
     topic = "BullsEye USG needle guidance surgical navigator";
   } else if (pathname.includes('/suture')) {
     topic = "SutureMimix high-durability surgical wound closure pad";
-  } else if (pathname.includes('/breve')) {
+  } else if (pathname.includes('/breve') || pathname.includes('/breva')) {
     topic = "B.R.E.V.A Breast Biopsy and Biopsy Assistance Simulator";
   }
 
@@ -98,7 +98,7 @@ function generateVideoTitleText(pathname, src) {
     simulator = "MSK Inject Upper Limb Simulator";
   } else if (pathname.includes('/bulls-eye') || pathname.includes('/bull-eye')) {
     simulator = "BullsEye USG Needle Guidance Simulator";
-  } else if (pathname.includes('/breve')) {
+  } else if (pathname.includes('/breve') || pathname.includes('/breva')) {
     simulator = "B.R.E.V.A Breast Biopsy Simulator";
   }
   return `Interactive clinical video demonstration of the ${simulator}`;
@@ -3157,7 +3157,7 @@ const ROUTE_SEO = {
     ogDesc: "Collab with our engineering and clinical teams to build, customize, or distribute medical simulators.",
     keywords: ["partner with one simulation", "medical distributor opportunities", "custom simulator manufacturing"]
   },
-  '/portfolio/breve': {
+  '/portfolio/breva': {
     title: "B.R.E.V.A Breast Radiology Education, Visualization & Assessment | One Simulation",
     description: "Master real-time needling, axillary lymph node targeting, and ultrasound-guided breast biopsy procedures repeatedly with the B.R.E.V.A high-fidelity simulator.",
     ogDesc: "Master real-time needling, axillary lymph node targeting, and ultrasound-guided breast biopsy procedures repeatedly with the B.R.E.V.A high-fidelity simulator.",
@@ -3187,7 +3187,7 @@ const ROUTE_SEO = {
       "category": "Breast Intervention Simulation",
       "offers": {
         "@type": "Offer",
-        "url": "https://onesimulation.co.in/portfolio/breve",
+        "url": "https://onesimulation.co.in/portfolio/breva",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock"
       },
@@ -3239,7 +3239,7 @@ const ROUTE_SEO = {
     breadcrumbs: [
       { name: "Home", item: "https://onesimulation.co.in/" },
       { name: "Portfolio", item: "https://onesimulation.co.in/product-list" },
-      { name: "B.R.E.V.A", item: "https://onesimulation.co.in/portfolio/breve" }
+      { name: "B.R.E.V.A", item: "https://onesimulation.co.in/portfolio/breva" }
     ],
     faqs: [
       {

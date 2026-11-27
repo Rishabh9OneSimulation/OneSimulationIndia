@@ -61,7 +61,7 @@ const ProductCategoryTabs = () => {
       image: brevaImage,
       categories: ['womens-health', 'radiology', 'task-series'],
       primaryLink: '/brava-order',
-      secondaryLink: '/portfolio/breve',
+      secondaryLink: '/portfolio/breva',
       primaryBtnText: "Order Now"
     },
     {

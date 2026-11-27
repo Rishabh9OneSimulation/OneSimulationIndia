@@ -181,7 +181,8 @@ const Meningomylocele = lazy(() => import('./components/Meningomylocele'))
 const CVSMimixBrochure = lazy(() => import('./components/CVSMimixBrochure'))
 const FetalLandingPage = lazy(() => import('./components/FetalLandingPage'))
 const BiopsyLandingPage = lazy(() => import('./components/BiopsyLandingPage'))
-const BreastBiopsy = lazy(() => import('./components/Biopsy/BreastBiopsy'))
+// Preserved for future use:
+// const BreastBiopsy = lazy(() => import('./components/Biopsy/BreastBiopsy'))
 const RenalBiopsy = lazy(() => import('./components/Biopsy/RenalBiopsy'))
 const LiverBiopsy = lazy(() => import('./components/Biopsy/LiverBiopsy'))
 const ThyroidBiopsy = lazy(() => import('./components/Biopsy/ThyroidBiopsy'))
@@ -293,7 +294,8 @@ function App() {
           <Route path="/portfolio/simtom-expert" element={<CTSimulatorExpert />} />
           <Route path="/portfolio/suture-pad" element={<SuturePad />} />
           <Route path="/portfolio/bulls-eye" element={<BullsEye />} />
-          <Route path="/portfolio/breve" element={<BrevaShowcase />} />
+          <Route path="/portfolio/breva" element={<BrevaShowcase />} />
+          <Route path="/portfolio/breve" element={<Navigate to="/portfolio/breva" replace />} />
           <Route path="/portfolio/fetal-intervention" element={<FetalLandingPage />} />
           <Route path="/portfolio/fetal-amnio" element={<AmnioSimulator />} />
           <Route path="/portfolio/fetal-cvs" element={<CVSSimulator />} />
@@ -328,7 +330,7 @@ function App() {
           <Route path="/portfolio/biopsy-renal" element={<RenalBiopsy />} />
           <Route path="/portfolio/biopsy-liver" element={<LiverBiopsy />} />
           <Route path="/portfolio/biopsy-thyroid" element={<ThyroidBiopsy />} />
-          <Route path="/portfolio/biopsy-breast" element={<BreastBiopsy />} />
+          <Route path="/portfolio/biopsy-breast" element={<BrevaShowcase />} />
           <Route path="/portfolio/biopsy-bone" element={<ComingSoon />} />
           <Route path="/portfolio/biopsy-prostate" element={<ProstetBiopsy />} />
           <Route path="/portfolio/msk-series" element={<MskLandingPage />} />

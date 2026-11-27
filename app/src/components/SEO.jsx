@@ -176,6 +176,7 @@ export default function SEO({ title, description, ogDesc, schema, breadcrumbs, f
         '/portfolio/fetal-shunt': 'FetalMedicine.jpeg',
         '/portfolio/fetal-bipolar-cord': 'FetalMedicine.jpeg',
         '/portfolio/fetal-meningomylocele': 'FetalMedicine.jpeg',
+        '/portfolio/breva': 'Breva2.png',
         '/portfolio/breve': 'Breva2.png',
         '/brava-order': 'Breva2.png',
         '/brava-checkout': 'Breva2.png',
