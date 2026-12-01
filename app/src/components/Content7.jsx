@@ -5,19 +5,19 @@ const Content7 = () => {
   const testimonials = [
     {
       id: 1,
-      videoUrl: "https://vimeo.com/982536060?preload=none",
+      videoUrl: "https://youtu.be/rp8hJeFEbbo",
       timestamp: "00:00",
       isPlaying: false
     },
     {
       id: 2,
-      videoUrl: "https://vimeo.com/982536211?preload=none",
+      videoUrl: "https://youtu.be/7cLZ0JtoVog",
       timestamp: "00:17",
       isPlaying: false
     },
     {
       id: 3,
-      videoUrl: "https://vimeo.com/982536161?preload=none",
+      videoUrl: "https://youtu.be/M6rsPhWTah8",
       timestamp: "00:07",
       isPlaying: false
     }
@@ -41,7 +41,7 @@ const Content7 = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
             <div key={testimonial.id} className="relative">
-              <div className="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
+              <div className="bg-black rounded-lg overflow-hidden shadow-lg">
                 <div className="aspect-video relative">
                   <ReactPlayer
                     url={testimonial.videoUrl}
@@ -49,15 +49,13 @@ const Content7 = () => {
                     height="100%"
                     controls={true}
                     playing={false}
+                    playsinline={true}
                     config={{
-                      vimeo: {
-                        playerOptions: {
-                          responsive: true,
-                          autopause: false,
-                          autoplay: false,
-                          title: false,
-                          byline: false,
-                          portrait: false
+                      youtube: {
+                        playerVars: {
+                          modestbranding: 1,
+                          rel: 0,
+                          iv_load_policy: 3
                         }
                       }
                     }}

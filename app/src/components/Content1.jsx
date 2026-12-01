@@ -45,23 +45,21 @@ const Content1 = () => {
 
             {/* Right Side - Video Player */}
             <div className="relative">
-              <div className="bg-gradient-to-b from-orange-200 to-pink-200 rounded-lg overflow-hidden shadow-lg">
+              <div className="bg-black rounded-lg overflow-hidden shadow-lg">
                 <div className="aspect-video relative">
                   <ReactPlayer
-                    url="https://vimeo.com/1083429547?preload=none"
+                    url="https://youtu.be/4H3lTYfdwak"
                     width="100%"
                     height="100%"
                     controls={true}
                     playing={false}
+                    playsinline={true}
                     config={{
-                      vimeo: {
-                        playerOptions: {
-                          responsive: true,
-                          autopause: false,
-                          autoplay: false,
-                          title: false,
-                          byline: false,
-                          portrait: false
+                      youtube: {
+                        playerVars: {
+                          modestbranding: 1,
+                          rel: 0,
+                          iv_load_policy: 3
                         }
                       }
                     }}

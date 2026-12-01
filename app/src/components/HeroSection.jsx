@@ -1,62 +1,111 @@
-import React, { useCallback, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import heroBackgroundVideo from "../assets/videos/background.mp4";
 
-/** Vimeo background embed — keep in sync with hero video */
-const VIMEO_VIDEO_ID = "1081755449";
-const VIMEO_EMBED_SRC = `https://player.vimeo.com/video/${VIMEO_VIDEO_ID}?background=1&autoplay=1&loop=1&muted=1&autopause=0&playsinline=1&byline=0&title=0&controls=0&dnt=1`;
 /**
- * Poster from Vimeo CDN (same video) — shows instantly while iframe buffers.
- * Updated if you change VIMEO_VIDEO_ID (run oembed or grab from Vimeo share).
+ * Poster image displayed immediately while the hero video buffers.
  */
-const VIMEO_POSTER_URL =
+const HERO_POSTER_URL =
   "https://i.vimeocdn.com/video/2012603517-45f5193c7fed6b2a95fa3a423f375f42fe7b0af82167eebb65fddce671936adb-d_960?region=us";
-
-const iframeCoverStyle = {
-  width: "177.77vh",
-  height: "100vh",
-  minWidth: "100vw",
-  minHeight: "56.25vw",
-  pointerEvents: "none",
-};
 
 const HeroSection = () => {
   const navigate = useNavigate();
-  const [iframeLoaded, setIframeLoaded] = useState(false);
+  const videoRef = useRef(null);
+  const [isVideoReady, setIsVideoReady] = useState(false);
 
-  const onIframeLoad = useCallback(() => {
-    setIframeLoaded(true);
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return undefined;
+
+    // Ensure muted state is set directly on the DOM node for reliable autoplay
+    video.muted = true;
+    video.defaultMuted = true;
+
+    let revealed = false;
+
+    const cleanupListeners = () => {
+      video.removeEventListener("canplaythrough", tryRevealVideo);
+      video.removeEventListener("playing", tryRevealVideo);
+      video.removeEventListener("progress", tryRevealVideo);
+      video.removeEventListener("timeupdate", tryRevealVideo);
+    };
+
+    const tryRevealVideo = () => {
+      if (revealed) return;
+
+      if (video.paused) {
+        const p = video.play();
+        if (p && typeof p.catch === "function") p.catch(() => {});
+        return;
+      }
+
+      // Reveal once enough video data is buffered for smooth, buffer-free playback
+      let readyToReveal = video.readyState >= 4;
+      if (!readyToReveal && video.readyState >= 3 && video.buffered.length > 0) {
+        const t = video.currentTime;
+        for (let i = 0; i < video.buffered.length; i += 1) {
+          if (video.buffered.start(i) <= t && video.buffered.end(i) - t >= 2) {
+            readyToReveal = true;
+            break;
+          }
+        }
+      }
+
+      if (readyToReveal) {
+        revealed = true;
+        setIsVideoReady(true);
+        cleanupListeners();
+      }
+    };
+
+    video.addEventListener("canplaythrough", tryRevealVideo);
+    video.addEventListener("playing", tryRevealVideo);
+    video.addEventListener("progress", tryRevealVideo);
+    video.addEventListener("timeupdate", tryRevealVideo);
+
+    const playPromise = video.play();
+    if (playPromise && typeof playPromise.catch === "function") {
+      playPromise.catch(() => {});
+    }
+    tryRevealVideo();
+
+    return cleanupListeners;
   }, []);
 
   return (
     <section className="relative min-h-screen w-full overflow-hidden pb-16 pt-20">
-      {/* Video layer: poster first (instant), iframe fades in when ready */}
-      <div className="absolute inset-0 z-0 h-full w-full overflow-hidden">
-        <div className="absolute inset-0 h-full w-full">
-          {/* iframe stays visible to the browser (better autoplay); poster covers until loaded */}
-          <iframe
-            src={VIMEO_EMBED_SRC}
-            onLoad={onIframeLoad}
-            className="absolute left-1/2 top-1/2 z-0 -translate-x-1/2 -translate-y-1/2"
-            style={iframeCoverStyle}
-            frameBorder="0"
-            allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
-            title="Background Video"
-            referrerPolicy="strict-origin-when-cross-origin"
+      {/* Video layer: poster first (instant), muted looping video fades in once buffered */}
+      <div className="pointer-events-none absolute inset-0 z-0 h-full w-full overflow-hidden">
+        <div className="relative h-full w-full">
+          <video
+            ref={videoRef}
+            src={heroBackgroundVideo}
+            poster={HERO_POSTER_URL}
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="auto"
+            disablePictureInPicture
+            disableRemotePlayback
+            className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover"
+            aria-hidden="true"
           />
           <img
-            src={VIMEO_POSTER_URL}
+            src={HERO_POSTER_URL}
             alt=""
             width={1920}
             height={1080}
             loading="eager"
             decoding="async"
             fetchpriority="high"
-            className={`absolute inset-0 z-1 h-full w-full object-cover transition-opacity duration-500 ease-out ${iframeLoaded ? "pointer-events-none opacity-0" : "opacity-100"
-              }`}
-            aria-hidden
+            className={`absolute inset-0 z-1 h-full w-full object-cover transition-opacity duration-500 ease-out ${
+              isVideoReady ? "pointer-events-none opacity-0" : "opacity-100"
+            }`}
+            aria-hidden="true"
           />
         </div>
-        <div className="absolute inset-0 z-10 bg-black/40" />
+        <div className="pointer-events-none absolute inset-0 z-10 bg-black/40" />
       </div>
 
       {/* Main Hero Content */}
